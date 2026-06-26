@@ -1,0 +1,9 @@
+# 隐私 / 运行时文件
+config.php
+data/
+.backup/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+*.log
